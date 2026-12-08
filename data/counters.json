@@ -1,0 +1,13 @@
+{
+  "weights": {
+    "tank": 1.0,
+    "swarm_ground": 1.0,
+    "swarm_air": 1.0,
+    "air": 0.9,
+    "support_air": 0.9,
+    "support_ground": 0.85,
+    "single_target": 0.8,
+    "building": 0.7
+  },
+  "notes": "Valeurs heuristiques initiales à ajuster avec des replays/captures. Ce fichier n'est pas une vérité de matchup officielle."
+}
