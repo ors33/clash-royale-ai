@@ -1,0 +1,9 @@
+{
+  "giant": {"name": "Géant", "tags": ["tank", "ground", "single_target"], "preferred_placement": "building_or_high_damage"},
+  "mega_knight": {"name": "Méga chevalier", "tags": ["tank", "ground", "splash", "jump"], "preferred_placement": "kite_then_dps"},
+  "minion_horde": {"name": "Horde de gargouilles", "tags": ["swarm_air", "air"], "preferred_placement": "anti_air_or_spell"},
+  "skeleton_army": {"name": "Armée de squelettes", "tags": ["swarm_ground", "ground"], "preferred_placement": "splash_or_spell"},
+  "musketeer": {"name": "Mousquetaire", "tags": ["support_ground", "ranged", "single_target"], "preferred_placement": "quick_dps"},
+  "baby_dragon": {"name": "Bébé dragon", "tags": ["support_air", "air", "splash"], "preferred_placement": "anti_air"},
+  "balloon": {"name": "Ballon", "tags": ["tank", "air", "building_target"], "preferred_placement": "anti_air_or_building"}
+}
