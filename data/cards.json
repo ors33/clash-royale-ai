@@ -1,0 +1,14 @@
+{
+  "mini_pekka": {"name": "Mini P.E.K.K.A", "elixir": 4, "tags": ["single_target_ground", "high_damage"], "counters": {"tank": 1.0, "support_ground": 0.65, "building": 0.15}},
+  "valkyrie": {"name": "Valkyrie", "elixir": 4, "tags": ["splash_ground", "melee"], "counters": {"swarm_ground": 1.0, "support_ground": 0.75}},
+  "musketeer": {"name": "Musketeer", "elixir": 4, "tags": ["ranged", "anti_air"], "counters": {"air": 0.95, "support_air": 0.9, "support_ground": 0.55}},
+  "bats": {"name": "Bats", "elixir": 2, "tags": ["swarm_air", "fast"], "counters": {"tank": 0.65, "building": 0.6, "single_target": 0.65}},
+  "skeleton_army": {"name": "Skeleton Army", "elixir": 3, "tags": ["swarm_ground", "high_dps"], "counters": {"tank": 0.95, "single_target": 1.0}},
+  "tesla": {"name": "Tesla", "elixir": 4, "tags": ["defensive_building", "anti_air"], "counters": {"tank": 0.8, "air": 0.85, "building": 0.25}},
+  "inferno_tower": {"name": "Inferno Tower", "elixir": 5, "tags": ["defensive_building", "ramping_damage"], "counters": {"tank": 1.0, "building": 0.35}},
+  "fireball": {"name": "Fireball", "elixir": 4, "tags": ["spell", "splash"], "counters": {"support_ground": 0.8, "support_air": 0.8, "swarm_ground": 0.55, "swarm_air": 0.55}},
+  "arrows": {"name": "Arrows", "elixir": 3, "tags": ["spell", "splash"], "counters": {"swarm_ground": 1.0, "swarm_air": 1.0}},
+  "knight": {"name": "Knight", "elixir": 3, "tags": ["durable_ground", "melee"], "counters": {"support_ground": 0.65, "single_target": 0.45}},
+  "archers": {"name": "Archers", "elixir": 3, "tags": ["ranged", "anti_air"], "counters": {"air": 0.8, "support_air": 0.7, "support_ground": 0.45}},
+  "cannon": {"name": "Cannon", "elixir": 3, "tags": ["defensive_building"], "counters": {"tank": 0.75, "building": 0.2}}
+}
